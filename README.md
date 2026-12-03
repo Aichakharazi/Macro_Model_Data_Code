@@ -40,6 +40,9 @@ Outputs:
 
 VAR: 
 
+- Run 
+
+Outputs:
 - VAR_ROBUSTNESS_EXTENDED_4_Comp_CholFirst.pdf}
 - VAR_ROBUSTNESS_EXTENDED_6_Comp_Lag20.pdf}
 - VAR_ROBUSTNESS_EXTENDED_2_Comp_SignFixed.pdf}

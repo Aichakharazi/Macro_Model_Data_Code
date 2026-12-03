@@ -1,3 +1,4 @@
+
 var pi, LAM1, rk, I, utilz,  omegabare, RK, NE, LAMZ, C, wN, 
 L, K, R, PP, Wstar, Fp, Fpw, Y, AME,
 nnup, muupsilon, ggg, muzstar, gamma, sigomee, zetc, zeti, kk, QK, 
@@ -488,9 +489,6 @@ horizon_labels = {'Q1','Q4','Q8','Q20','Q1000'};
 nH = length(horizon_values);
 nVarsTab = length(table_vars);
 nShocksTab = length(table_shocks);
-
-.
-
 CVD_raw = NaN(nVarsTab, nShocksTab, nH);
 VD_table = NaN(nVarsTab, nShocksTab);  
 captured_share = NaN(nVarsTab, nH);      

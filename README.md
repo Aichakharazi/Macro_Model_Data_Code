@@ -40,7 +40,7 @@ Outputs:
 
 VAR: 
 
-- Run VAR_main.m # produce the BVAR model results
+- Run PaperCode.m # produce the BVAR model results
 
 Outputs:
 - VAR_ROBUSTNESS_EXTENDED_4_Comp_CholFirst.pdf

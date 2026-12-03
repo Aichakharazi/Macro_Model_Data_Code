@@ -1,5 +1,5 @@
 # Replication file:
-# "Macroeconomic effects of collateral requirements and financial shocks" Macroeconomic Dynamics (2026), 1–42 
+# "Macroeconomic effects of collateral requirements and financial shocks"
 
 - MATLAB version R2024a
 - Dynare: dynare version 4.4.3

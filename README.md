@@ -16,9 +16,9 @@ Outputs:
 
 Main results: 
 
-- sensitivity_compare_main_irfs_e10.pdf
-- sensitivity_adjcost_main_irfs_e10.pdf
-- sensitivity_bankruptcy_main_irfs_e10.pdf
+- Figure 2 (sensitivity_compare_main_irfs_e10.pdf)
+- Figure 3 (sensitivity_adjcost_main_irfs_e10.pdf)
+- Figure 4 (sensitivity_bankruptcy_main_irfs_e10.pdf)
 
 Tables:
 
@@ -33,6 +33,7 @@ Figure1P.py # produce Figure 1
 - Run Figure1P.py
 
 Outputs:   
+
 - Fig1Panela.pdf
 - Fig1Panelb.pdf
 
@@ -43,9 +44,9 @@ VAR:
 - Run PaperCode.m # produce the BVAR model results
 
 Outputs:
-- VAR_ROBUSTNESS_EXTENDED_4_Comp_CholFirst.pdf
-- VAR_ROBUSTNESS_EXTENDED_6_Comp_Lag20.pdf
-- VAR_ROBUSTNESS_EXTENDED_2_Comp_SignFixed.pdf
+- Figure 5 (VAR_ROBUSTNESS_EXTENDED_4_Comp_CholFirst.pdf)
+- Figure 6 (VAR_ROBUSTNESS_EXTENDED_6_Comp_Lag20.pdf)
+- Figure 7 (VAR_ROBUSTNESS_EXTENDED_2_Comp_SignFixed.pdf)
 
 
 

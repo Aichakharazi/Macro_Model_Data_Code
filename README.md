@@ -39,7 +39,7 @@ Outputs:
 
 # ---------------------------
 
-VAR: 
+BVAR: 
 
 - Run PaperCode.m # produce the BVAR model results
 

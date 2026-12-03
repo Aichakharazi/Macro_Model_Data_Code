@@ -689,7 +689,7 @@ disp('LaTeX tables exported to variance_decomposition_tables.tex');
 
 stoch_simul(order=1,irf=104,conditional_variance_decomposition=[1,4,8,20,1000],nocorr,nofunctions, hp_filter =1600); 
 
-save('results_with_speculation.mat','oo_','M_','options_','bayestopt_');
+save('results_main.mat','oo_','M_','options_','bayestopt_');
 
 
 

@@ -9,8 +9,8 @@
 
 colcapitalinvest4wo.mod # main file, model solutions, IRFs, main  results
 
-- Run colcapitalinvest4wo.mod file
-- Run reportresults
+- Run colcapitalinvest4wo.mod 
+- Run reportresults.m
 
 Outputs:
 
@@ -43,9 +43,9 @@ VAR:
 - Run VAR_main.m # produce the BVAR model results
 
 Outputs:
-- VAR_ROBUSTNESS_EXTENDED_4_Comp_CholFirst.pdf}
-- VAR_ROBUSTNESS_EXTENDED_6_Comp_Lag20.pdf}
-- VAR_ROBUSTNESS_EXTENDED_2_Comp_SignFixed.pdf}
+- VAR_ROBUSTNESS_EXTENDED_4_Comp_CholFirst.pdf
+- VAR_ROBUSTNESS_EXTENDED_6_Comp_Lag20.pdf
+- VAR_ROBUSTNESS_EXTENDED_2_Comp_SignFixed.pdf
 
 
 
